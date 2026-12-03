@@ -1,5 +1,5 @@
 streamlit
-kerykeion
+kerykeion==4.4.0
 matplotlib
 pandas
 numpy
