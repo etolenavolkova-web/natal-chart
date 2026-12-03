@@ -1,7 +1,6 @@
 import streamlit as st
-from kerykeion import AstrologicalSubject
+from kerykeion.astrological_subject import AstrologicalSubject
 import matplotlib.pyplot as plt
-import matplotlib.patches as patches
 from datetime import datetime
 import numpy as np
 import pandas as pd
@@ -110,6 +109,8 @@ if st.sidebar.button("✨ Рассчитать карту"):
             
         except Exception as e:
             st.error(f"❌ Ошибка: {str(e)}")
+            import traceback
+            st.code(traceback.format_exc())
 
 st.sidebar.markdown("---")
 st.sidebar.markdown("Сделано с ❤️ для любимой")
