@@ -1,5 +1,5 @@
 import streamlit as st
-from kerykeion.astrological_subject import AstrologicalSubject
+from kerykeion import AstrologicalSubject
 import matplotlib.pyplot as plt
 from datetime import datetime
 import numpy as np
